@@ -1,26 +1,30 @@
-# Hello 👋, I'm Ara Rosalia
-### Fullstack Engineer, Front-end Develloper, AI Engineer, UI/UX Designer
+# Hi, I'm Ara 👋
 
-Informatics student & passionate developer interested in blending app development, AI, and thoughtful UI/UX design to build useful tools.
+I'm an Informatics undergraduate based in Yogyakarta, Indonesia.
 
-## Contact Me
-<p><a href="https://www.linkedin.com/in/ara-rosalia-safitri/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> </p>
+I build responsive web applications using React and TypeScript,
+with additional experience in UI/UX design and machine learning.
 
-## Skills
+## Experience
 
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="php" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>&nbsp;
-</p>
+- Former Full-Stack Developer Intern at PT Mitra Optima Talenta
+- Teaching Assistant for 42 programming students
+- AI Engineering Cohort at DBS Foundation Coding Camp
 
-## GitHub Stats
+## Technical Skills
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ararsllia&theme=radical" alt="GitHub Streak" />
+- Frontend: React, TypeScript, JavaScript, HTML, CSS
+- Backend: Laravel, PHP, REST APIs
+- Database: PostgreSQL, MySQL
+- Machine Learning: Python
+- Design: Figma
 
+## Currently Exploring
+
+- Frontend performance and accessibility
+- Machine learning for education
+
+## Open To
+
+Remote internships and junior developer opportunities.
+Based in Indonesia (UTC+7).
